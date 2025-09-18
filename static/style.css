@@ -1,0 +1,68 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.bg-gradient {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+}
+
+.bg-gradient-primary , .btn-gradient{
+    background: linear-gradient(90deg, #ff758c, #ff7eb3);
+}
+h3{
+    color: #ff758c;
+}
+.main
+{
+    background: linear-gradient(90deg, #ff758c, #ff7eb3) !important;
+    padding: 20px;
+}
+
+.card {
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    margin-bottom: 40px;
+    background-color: #ffffffcc; 
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+input, select {
+    border-radius: 12px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+}
+input:focus {
+    outline: none !important;
+    border: 2px solid #ff7eb3 !important; 
+    box-shadow: 0 0 5px #ff7eb3 !important;
+}
+
+table {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(90deg, #ff758c, #ff7eb3);
+    color: white;
+    font-weight: 600;
+}
+
+tbody tr {
+    background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+    background-color: #ffe3ec;
+}
+
+.alert {
+    border-radius: 12px;
+    font-weight: 500;
+}

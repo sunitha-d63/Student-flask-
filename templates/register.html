@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow-lg p-4">
+  <h3 class="text-center">Student Registration</h3>
+  <form method="POST">
+    <div class="mb-3">
+      <label>Name</label>
+      <input type="text" name="name" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" name="email" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label>Phone</label>
+      <input type="text" name="phone" class="form-control" maxlength="10" required>
+    </div>
+    <div class="mb-3">
+      <label>Course</label>
+      <select name="course" class="form-control">
+        <option>B.Sc</option>
+        <option>B.Com</option>
+        <option>B.A</option>
+        <option>B.Tech</option>
+      </select>
+    </div>
+    <button class="btn btn-gradient fw-bold w-100">Register</button>
+
+  </form>
+</div>
+{% endblock %}
